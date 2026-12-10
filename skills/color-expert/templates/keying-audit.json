@@ -1,0 +1,30 @@
+{
+  "provenance": "Synthetic example, not a brand palette",
+  "key": "cobalt",
+  "colors": [
+    {
+      "name": "cobalt",
+      "hex": "#2346d5"
+    },
+    {
+      "name": "coral",
+      "hex": "#ff6a3d"
+    },
+    {
+      "name": "lemon",
+      "hex": "#ffd24a"
+    },
+    {
+      "name": "pale blue tint",
+      "hex": "#c5e3f4"
+    },
+    {
+      "name": "navy ink",
+      "hex": "#141b3f"
+    },
+    {
+      "name": "cream ground",
+      "hex": "#faf4e8"
+    }
+  ]
+}

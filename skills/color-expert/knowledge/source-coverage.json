@@ -268,6 +268,38 @@
       "path": "knowledge/references/photo-video-grading.md",
       "type": "project-synthesis",
       "coverage": "ACES input/output/metadata and Adobe Camera Raw source sections read; no grading execution"
+    },
+    {
+      "id": "palette-craft",
+      "path": "knowledge/references/palette-craft.md",
+      "kind": "project-method",
+      "url": null,
+      "reviewed": "2026-12-09",
+      "coverage": "Project method; read the note for limitations."
+    },
+    {
+      "id": "brand-identity",
+      "path": "knowledge/references/brand-identity.md",
+      "kind": "project-method",
+      "url": null,
+      "reviewed": "2026-12-09",
+      "coverage": "Project method; read the note for limitations."
+    },
+    {
+      "id": "asset-set-color",
+      "path": "knowledge/references/asset-set-color.md",
+      "kind": "project-method",
+      "url": null,
+      "reviewed": "2026-12-09",
+      "coverage": "Project method; read the note for limitations."
+    },
+    {
+      "id": "derge-keying",
+      "path": "knowledge/references/derge-keying.md",
+      "kind": "creator-guidance-and-partial-primary-source-notes",
+      "url": "https://www.youtube.com/watch?v=UcLTKIqHKSI",
+      "reviewed": "2026-12-09",
+      "coverage": "Complete auto-captioned video transcript and six page photographs of the 1966 book; the book's full text was not read; no visual review of the video"
     }
   ],
   "excluded": "Private captures, user preferences and historical evaluations are not distributed."

@@ -12,6 +12,8 @@ Oklab is by Björn Ottosson, Copyright(c)2020 Björn Ottosson. His MIT notice is
 
 Research findings, mathematical definitions and project analysis are distinguished from creator expression. Notes provide short attributed context and links, not copied transcripts, course reconstructions or artwork. The detailed Color Fidget lesson outline was replaced by brief project practice and pointers to the originals. Source attribution is not a blanket license to reuse third-party expression; future additions require the same review.
 
+`knowledge/references/derge-keying.md` paraphrases six teaching guides from Wana Derge, *Color, Form and Composition* (Wana Derge Art Association, 1966), with a few short attributed quotations, and summarizes Peter Donahue's interpretation from the linked Color Nerd video. No transcript, chart, swatch plate or page image is bundled. `tools/keying.mjs` is original project code implementing that interpretation; its numeric choices come from neither source.
+
 ## Excluded dependencies
 
 APCA integration and colorparsley are not bundled or required. Their historical notices remain unchanged in `licenses/` for traceability only and do not describe this package's runtime dependencies or license its original code.

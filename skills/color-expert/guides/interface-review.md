@@ -8,7 +8,7 @@ This optional adapter inspects your self-contained HTML rather than replacing it
 node tools/interface-review.mjs prepare templates/interface-study.html templates/interface-contract.json "$HOME/color-expert-private-state/interface-01"
 ```
 
-Create the external private state directory first as shown in `guides/private-feedback.md`. The output parent must be an existing owner-only external directory.
+Create the external private state directory first as shown in `guides/getting-started.md`. The output parent must be an existing owner-only external directory.
 
 Exit 3 means prepared but **unverified**, not failed setup. Every revision needs a new output directory. Keep user content and runs private. Do not execute untrusted HTML merely because it was supplied as evidence. Review authority and tool permissions still apply. External tools/styles/assets, embedded documents and network applications are outside this adapter; its resource screen is not a security sandbox. Do not strip dependencies to force an app through it.
 

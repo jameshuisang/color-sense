@@ -72,4 +72,4 @@ These are this project's operating judgments based on the cited mechanisms. They
 5. Form a specific causal hypothesis; change one diagnostic variable; render and compare. Final art direction may vary multiple variables after diagnosis. Keep a bounded revision budget and an explicit unresolved list.
 6. Preserve failed variants and reasons as scoped evidence. Record the user's actual feedback separately from model critique. A single attractive result is a candidate lesson, not a universal law or a trained model update.
 
-Use the repository’s candidate evaluation protocols for challenge prompts and required evidence. These are a manual evaluation specification, not proof that the agent has mastered the subject. Existing automated tests check packaging and invariants only. Review multiple outputs and a held-out task before promoting a reusable rule; maintain a rollback path and do not overwrite scientific constraints with preferences.
+Automated tests check packaging and invariants only. Review multiple outputs and a held-out task before promoting a reusable rule; maintain a rollback path and do not overwrite scientific constraints with preferences.

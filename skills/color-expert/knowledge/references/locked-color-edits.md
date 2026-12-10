@@ -1,6 +1,6 @@
 # Color edits with locked structure
 
-A project method to test, not a claim of proven better taste. Use it when the user wants color changes while preserving linework, geometry, objects or material identity. It does not replace the existing independent rendered-review requirement.
+A project method to test, not a claim of proven better taste. Use it when the user wants color changes while preserving linework, geometry, objects or material identity.
 
 ## Resolve the editing contract first
 
@@ -17,7 +17,7 @@ When exploration is authorized, make two plausible distributions while holding d
 - **Structure-led:** keep enough light–dark/chroma separation for the main frame, base, tools and material changes to read. The focal subject belongs inside that larger structure.
 - **Focal-led:** concentrate emphasis on the relevant gesture, object or action while keeping supporting objects identifiable. Do not automatically make every support pale or gray.
 
-These are comparison hypotheses, not mandatory styles or a demand for vivid color. On a greenhouse drawing, one option might distinguish the frame, wood and wheels through different values; another might reduce those contrasts to emphasize hands and a flower. Either can serve the brief. Compare the whole scene before preferring the clearer focal point. Do not recolor protected outlines to manufacture either option.
+These are comparison hypotheses, not mandatory styles or a demand for vivid color. On a drawing of a greenhouse, for example, one option might distinguish the frame, wood and wheels through different values; another might reduce those contrasts to emphasize hands and a flower. Either can serve the brief. Compare the whole scene before preferring the clearer focal point. Do not recolor protected outlines to manufacture either option.
 
 Name the important material or object distinctions before making colors: for example metal frame versus timber shelf, transparent pane versus solid wall, wheel versus ground. Color alone need not communicate physical material truth, and a screenshot cannot verify a real material. The question here is whether the intended drawing remains intelligible.
 

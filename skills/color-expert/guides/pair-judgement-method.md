@@ -29,8 +29,4 @@ Keep actual composition, text, shape, area, adjacency and viewing size fixed wit
 
 Use a declared space for constructing variants, record resulting delivered colors and test gamut before rendering. If an OKLCH hue change also changes rendered luminance, report the confound or redesign the control. Equal OKLCH L is not equal luminance; HSL saturation is not perceptual chroma. Preserve valid functional contrast and non-color cues in user-facing candidates. In a laboratory-only low-contrast stimulus, flag the stimulus as unsuitable for functional text rather than silently failing accessibility.
 
-Collect rationale-blind observations first. Freeze review targets, hypotheses, rejection criteria and budget before generation. Use the independent live-pixel reviewer for each evaluated revision. If human observers are unavailable, label feedback model-critic-only; do not claim human preference or population prediction. Compare pre/post expert snapshots on unseen briefs before claiming learning improved outcomes.
-
-## Candidate diagnostic module
-
-the repository’s candidate evaluation protocols specifies an unrun development module. It does not authorize recruiting participants, save invented preferences, enforce one aesthetic direction, or bypass the existing rendering/independent-review gate. Applicable source claims are in the compact evidence note; this guide supplies project hypotheses, not new scientific findings.
+Collect rationale-blind observations first. Freeze review targets, hypotheses, rejection criteria and budget before generation. Use the independent live-pixel reviewer for each evaluated revision. If human observers are unavailable, label feedback model-critic-only; do not claim human preference or population prediction.

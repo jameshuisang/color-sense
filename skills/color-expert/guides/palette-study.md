@@ -15,7 +15,7 @@ node tools/workflow.mjs review RUN review.json --state-dir /absolute/private-sta
 node tools/workflow.mjs status RUN --state-dir /absolute/private-state
 ```
 
-`start` snapshots selectively retrieved sources and scoped memories. `submit` validates six opaque sRGB tokens, calculates five text ratios, renders SVG/HTML and stops at awaiting-visual. The HTML omits author rationale to reduce reviewer priming. `prepare-visual` creates a live-document handoff and independent review packet, then awaits review. No saved PNG is required.
+`start` snapshots the selectively retrieved sources. `submit` validates six opaque sRGB tokens, calculates five text ratios, renders SVG/HTML and stops at awaiting-visual. The HTML omits author rationale to reduce reviewer priming. `prepare-visual` creates a live-document handoff and independent review packet, then awaits review. No saved PNG is required.
 
 The handoff records URL, HTML hash, SVG hash and a unique run/revision binding token embedded in the page. The reviewer must open that URL, read the token from the live DOM and actually inspect browser pixels. Text snapshots/DOM/computed styles alone are NOT sight. A browser visual tool can return a transient image internally; no persisted screenshot deliverable is required. If visual capability or a separate reviewer is unavailable, STOP and report the blocker.
 
@@ -42,10 +42,6 @@ The controller rejects missing/stale document evidence, modified local HTML/SVG,
 
 The renderer is a fixed 1000×700 study, not an actual finished app. Five opaque-sRGB text pairs at 4.5:1 do not certify whole-interface accessibility. No alpha, gradients, P3 rendering, interaction states, mobile or physical proof is implied. Runs are single-writer; interrupted writes require inspection, not blind replay. Old runs predate this contract and remain historical; start a fresh run rather than fabricate missing evidence.
 
-## Learning
-
-Real user feedback is scoped, versioned, correctable and revocable; see `guides/private-feedback.md`. Model critique or rubric success cannot self-promote into user preference or scientific fact. Learning changes local retrieval, not model weights. No new genuine preference is saved by synthetic verification runs.
-
 ## Tool discovery
 
 Before delegation and visual review, follow `guides/visual-tool-discovery.md`: inspect actual host tools and the selected environment, discover an authorized visual browser such as exposed Playwright or Egolite, read its guidance, and verify rendered visual output. Availability is not assumed, no install or permission bypass is implied, and lack of vision blocks acceptance. The reviewer must verify its own capability after delegation.
@@ -60,4 +56,4 @@ New runs require `brief.task` (see `templates/workflow-brief.json` and `guides/d
 
 ## Private state
 
-Use an external owner-only directory with `--state-dir` on every static workflow command. Installed assets remain read-only; API `start(stateRoot, brief)` retrieves bundled knowledge independently. This intentionally breaks commands that silently stored private data beside the installed skill. No legacy ledger is moved or discarded. A detected checkpoint problem or revised/revoked consumed memory stops resume, requiring inspection or a fresh run/context. See `guides/private-feedback.md` for rollback and privacy limitations.
+Use an external owner-only directory with `--state-dir` on every command; see `guides/getting-started.md`. Installed assets stay read-only and nothing is written beside them. Runs are plain files in that directory. Nothing is remembered between runs: the controller stores no preferences, and model critique or a rubric pass is never a user preference.

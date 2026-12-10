@@ -51,7 +51,8 @@
       "use-of-color"
     ],
     "palette-exploration": [
-      "convictions",
+      "palette-craft",
+      "derge-keying",
       "confident-color",
       "character-harmony"
     ],
@@ -125,6 +126,23 @@
     "locked-color-edits": [
       "locked-color-edits",
       "color-decision"
+    ],
+    "palette-craft": [
+      "palette-craft",
+      "derge-keying"
+    ],
+    "brand-palette": [
+      "palette-craft",
+      "brand-identity",
+      "derge-keying"
+    ],
+    "asset-set-color": [
+      "palette-craft",
+      "asset-set-color",
+      "derge-keying"
+    ],
+    "keying": [
+      "derge-keying"
     ]
   },
   "sources": [
@@ -383,6 +401,35 @@
       "kind": "project-method-pending-evaluation",
       "reviewed": "2026-11-16",
       "url": null
+    },
+    {
+      "id": "palette-craft",
+      "path": "knowledge/references/palette-craft.md",
+      "kind": "project-method",
+      "reviewed": "2026-12-09",
+      "url": null
+    },
+    {
+      "id": "brand-identity",
+      "path": "knowledge/references/brand-identity.md",
+      "kind": "project-method",
+      "reviewed": "2026-12-09",
+      "url": null
+    },
+    {
+      "id": "asset-set-color",
+      "path": "knowledge/references/asset-set-color.md",
+      "kind": "project-method",
+      "reviewed": "2026-12-09",
+      "url": null
+    },
+    {
+      "id": "derge-keying",
+      "path": "knowledge/references/derge-keying.md",
+      "kind": "creator-guidance-and-partial-primary-source-notes",
+      "reviewed": "2026-12-09",
+      "url": "https://www.youtube.com/watch?v=UcLTKIqHKSI",
+      "coverage": "Complete auto-captioned video transcript and six page photographs of the 1966 book; the book's full text was not read; no visual review of the video"
     }
   ]
 }

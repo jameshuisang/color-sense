@@ -1,45 +1,49 @@
-# A reason for the color, not a default look
+# Deciding, revising and reviewing color
 
-A project method for comparing color choices, not a scientific law or a global style preference. Use it to make the brief explicit, compare alternatives and diagnose revisions. It does not establish that any hue, style or model is generally better.
+Project method. How to frame a color decision, correct it without wrecking it, and review it honestly. For how to build the colors themselves, read `knowledge/references/palette-craft.md`. Nothing here is a scientific law or a house style.
 
-## 1. Set the brief and compare two strategies
+## 1. Frame the decision
 
-Use a compact **context-to-color contract** before generating:
-- **Communication:** one intended reading, two supporting qualities and one reading to avoid. Make these specific enough to distinguish the brief from a neighbouring use case; “beautiful and professional” is not diagnostic.
-- **Context:** medium, audience and viewing/use conditions; separate supplied facts from reversible assumptions. Research culturally consequential symbolism rather than assigning a population a universal taste.
-- **Relationships:** name the dominant field, supporting family and focal interruption, their approximate relative areas, adjacency and lightness/chroma relationships. Explain what unifies them and where deliberate tension serves the story. Harmony need not mean quiet, pastel, analogous or low contrast. Proportions are a starting hypothesis, not a 60–30–10 law.
-- **Alternatives:** create two genuinely distinct color strategies, not adjacent hex substitutions. State the tradeoff in meaning or emphasis. Hold composition, copy, geometry and lighting fixed when comparing color judgement, unless the brief explicitly needs a coupled change; label the confound if they vary.
-- **Applied proof:** judge color at its real size, placement and neighbouring colors. Check required functional roles/states separately. Equal swatches are not enough. Use the existing independent live-visual review, not code-only aesthetic verdicts.
+Before making colors, settle four things in a sentence each:
 
-For each substantial surface tint or dominant color, state its job: semantic role, narrative emphasis, material/illumination, or evidenced brand context. An adjective such as “sophisticated” alone is not a reason for a beige or blue wash. For functional UI, compare an unexplained tinted surface with a neutral candidate before adopting it; preserve required status and action meaning. For art, neutrality is not the default goal: a deliberately colored world or light source can be the intention. This is neither a ban on tints nor a preference for neutral, blue, green or beige palettes.
+- **Reading:** what the work should communicate, and what it must not be mistaken for. Make it specific enough to tell this brief from a neighbouring one; "beautiful and professional" does not.
+- **Context:** medium, audience and viewing conditions. Separate what was supplied from what you are assuming. Where symbolism matters to a particular audience, look it up for that audience.
+- **Relationships:** which color owns the area, which supports, which interrupts, and what unifies them. Harmony does not have to mean quiet, pastel or low contrast.
+- **Every large color has a job:** it carries meaning, emphasis, material, light or identity. If you cannot say which, the color is there by habit; choose again.
 
-For recoloring with preserved drawing or material distinctions, read `knowledge/references/locked-color-edits.md` before assigning colors. Resolve conflicts between protected linework and requested fills; compare structure-led and focal-led distributions when exploration is authorized.
+When the choice is open, make two strategies that really differ, and hold composition, copy and lighting fixed between them so color is the only variable. Skip the comparison for a narrow fix.
 
-## 2. Make one diagnostic correction, not a global cleanup
+## 2. Correct one thing
 
-Before revising, record **target**, **relationships to preserve**, and **likely tradeoff**. Examples of protected relationships are a face-to-hand action, a material distinction, or foreground/background separation. Quieting a competing reflection does not require desaturating the whole image. Muting, lightening and desaturation are not automatic improvements. Reduce the prompt to the requested correction and preserved relationships; do not add unrelated art-direction rules during an edit.
+Before revising, name the **defect**, the **relationships that must survive**, and the **likely cost**. Then change that one relationship.
 
-Compare actual before/after pixels at the same scale, including the focal detail and a region the edit should not change. Ask the independent reviewer to name both improvement and regression, not merely award a higher score. Retain the earlier version when the correction materially weakens a required relationship without compensation; if no defect warrants a change, keeping it is a valid outcome. In a fixed-budget experiment, preserve both candidates and apply the same retention rule to every arm.
+- A local problem gets a local fix. One element competing for attention does not call for desaturating the image.
+- Muting, lightening and desaturating are not improvements in themselves.
+- Compare before and after at the same scale, looking at the corrected area and at an area that should not have changed.
+- If the correction weakens something required and gains less than it costs, keep the earlier version. If no defect warrants a change, changing nothing is a valid result.
 
-## 3. A critic is evidence, not the user's taste oracle
+## 3. Review what is visible
 
-Keep objective/semantic failures, source fidelity, visual interpretation and preference separate. A higher aesthetic score cannot establish that the user will prefer an image. When reviewers or a user disagree, record the specific visible tradeoff and uncertainty rather than inventing a consensus or retroactively changing scores. Do not infer the cause of a user's choice when they gave no reason. Learn their exact feedback only within its actual scope; an interface reservation is not an instruction to remove atmospheric color from illustration.
+Technical correctness is the floor. A correct ramp, a tidy wheel relationship or a persuasive rationale does not make an application succeed.
 
-## 4. Keep the source-fidelity promise honest
+- Look at the result before the rationale. Note what story it tells, where the eye goes, what belongs together and what competes. Then compare with the brief. Only then check whether the rationale describes what is actually there.
+- Keep these judgments apart, because they come apart: fit to the brief, coherence of the relationships, attention order, distinctiveness, functional checks, and liking. A coherent palette can tell the wrong story; a tense one can be exactly right.
+- An unexpected reading from a viewer is evidence about the work, not an error by the viewer.
+- A reviewer, human or model, reports defects and tradeoffs. A score is not the user's taste, and a model reviewer is not an audience.
 
-An image-edit prompt asking to “lock the line layer” does not actually lock it. Image generation can redraw, add detail, or weaken contours while improving color. Inspect source and output, including small objects and distant outlines; report concrete drift separately from color quality. Exact preservation requires registered source/contour evidence, not a 3/4 visual impression. If that evidence is absent, mark exact preservation unverified; if drift is observed, mark that requirement failed. Do not accept an exact-preservation claim on aesthetic scores. Offer the approximate study as such only within the user's allowed scope, or use a genuinely constrained fill/layer workflow in a separately authorized task.
+## 4. Use feedback at its real scope
 
-## 5. Review the visible result before the rationale
+- Apply what the user said to the thing they said it about. A comment on one screen or one image is not a standing rule for other media or later projects unless they say so.
+- When the user gives no reason for a choice, do not invent one.
+- When reviewers or the user disagree, record the visible tradeoff. Do not manufacture a consensus.
 
-For a creative request, technical correctness is a floor, not the finish line. Choose colors that fit the particular story, audience and use, then make their relationships convincing in the actual composition. Do not substitute a technically correct ramp, complementary-wheel recipe or persuasive explanation for a successful application.
+## 5. Be honest about preservation
 
+When the task is to recolor while keeping a drawing or its details, read `knowledge/references/locked-color-edits.md` first.
 
-Before reading the author's rationale, the independent reviewer records the perceived story, attention order, relationships that belong together and any competing color. Then reveal the brief and judge fit. Finally read the rationale to check whether it describes the visible result, rather than letting eloquent prose rescue a weak palette. Revise a diagnosed relationship and preserve successful ones. An unexpected interpretation can be useful evidence; it is not proof that the viewer is wrong.
+- Asking an image generator to keep the linework does not make it keep the linework. Inspect source against output, including small and distant details, and report drift separately from color quality.
+- Exact preservation needs a constrained workflow or a registered comparison. Without that evidence call it unverified; if drift is visible, call it failed. A good-looking result does not settle it.
 
-Report **brief fit**, **relational harmony**, **attention hierarchy**, **appropriate distinctiveness**, **functional checks** and **personal preference** separately. A coherent palette can tell the wrong story; an intentionally tense palette can fit perfectly. A model reviewer is a development aid, not independent evidence of human comprehension. Consult the repository’s candidate evaluation protocols for a candidate evaluation; until output and audience observations exist, do not claim this guide improves taste.
+## Limits
 
-For a diagnosed pair or focal-to-ground issue, use `pair-judgement` and `guides/pair-judgement-method.md`. It adds separate whole-combination and named-foreground preference questions, not a new aggregate beauty score.
-
-## Evidence and limits
-
-This method combines `convictions`, `meaning-depth-method` and domain contracts into a comparison procedure. It adds no causal color-psychology claim, numerical beauty metric, automatic preference learning, or guarantee of unbiased review. The host must actually perform these comparisons; a guide and passing documentation tests cannot prove improved output.
+A procedure for comparing and revising, assembled from `convictions`, `meaning-depth-method` and the domain contracts. It adds no color-psychology claim and no beauty metric, and following it is not evidence that the result is better.

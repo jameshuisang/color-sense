@@ -13,6 +13,7 @@ Run these commands from the installed `color-expert/` folder containing `package
 
 ## Choose the right path
 
+- Making colors (a palette, a brand, a set of models, an illustration): read `knowledge/references/palette-craft.md` and the matching note named in `SKILL.md`, make the work, look at it rendered, and report it as self-reviewed. None of the workflows below is required for this.
 - Quick numeric question: run the contrast, ramp or space examples in the [skill README](../README.md). No visual-quality conclusion follows.
 - Existing self-contained HTML: use the actual-interface adapter below. Preserve its composition and behaviour.
 - Early palette exploration: use the static workflow documented in `guides/palette-study.md`. It is a fixed study, not a finished application.
@@ -20,7 +21,7 @@ Run these commands from the installed `color-expert/` folder containing `package
 
 ## Actual interface, complete sequence
 
-First create a new owner-only external directory as described in `guides/private-feedback.md`; these examples use $HOME/color-expert-private-state.
+First create a new owner-only directory outside the installed skill and outside any shared project, for example `mkdir -m 700 "$HOME/color-expert-private-state"`. If it already exists, inspect it before reusing it. The tools require an absolute path with no group or other permissions; this is not encryption.
 
 ```sh
 npm run interface -- prepare templates/interface-study.html templates/interface-contract.json "$HOME/color-expert-private-state/my-first-review"
@@ -50,10 +51,8 @@ A pass is not full accessibility or superior taste. The supplied contract covers
 - Unsupported alpha/gradient/nontext: do not override supported flags; use qualified measurement or leave unverified.
 - Cannot load local HTML: use an authorized host that supports the artifact; this package does not automatically create a server or upload your work.
 
-Keep runs, feedback and user files private. This skill is published under its stated license with separate third-party terms; private run data is not part of the public package.
-
-For complete optional-persistence setup, feedback commands and retention/rollback limits, read `guides/private-feedback.md`.
+Keep runs and user files private. This skill is published under its stated license with separate third-party terms; private run data is not part of the public package.
 
 ## What it can and can’t verify
 
-It can run supported numeric checks, identify declared workflow contradictions, bind review evidence to files, and stop when required evidence is missing. It cannot guarantee aesthetic quality, authenticate a reviewer merely from a submitted JSON flag, prove physical display/print accuracy from a screenshot, or prevent a complete private-store rollback without an independent authority. Photo/video/material guidance still needs appropriate host tools and real output review.
+It can run supported numeric checks, identify declared workflow contradictions, bind review evidence to files, and stop when required evidence is missing. It cannot guarantee aesthetic quality, authenticate a reviewer merely from a submitted JSON flag, prove physical display/print accuracy from a screenshot, Photo/video/material guidance still needs appropriate host tools and real output review.

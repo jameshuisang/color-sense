@@ -18,4 +18,4 @@ The color-only probe is an isolated diagnostic, never a production design recomm
 
 Freeze the design, analysis, runtime/model identifiers, source hashes and renderer artifacts before generation. Failure to bind these blocks execution, rather than permitting retrospective preregistration. Existing visible briefs are development cases, not held-out transfer tests. No participants may be recruited, contacted or assessed under this plan; a separate approved human study would need an audience, sample-size rationale, consent/privacy process and exclusion/analysis plan.
 
-Do not replace the contextual-harmony protocol with this test. Run semantic decoding alongside brief-fit, harmony, hierarchy and preference evidence, reporting each separately. No operational safety-critical task is involved.
+Run semantic decoding alongside brief-fit, harmony, hierarchy and preference evidence, reporting each separately. No operational safety-critical task is involved.
