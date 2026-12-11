@@ -4,8 +4,8 @@ import {mkdtempSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import vm from 'node:vm';
-import {prepare,assess,validateContract} from '../../skills/color-expert/tools/interface-review.mjs';
-const root=new URL('../../skills/color-expert/',import.meta.url),read=p=>readFileSync(new URL(p,root),'utf8');
+import {prepare,assess,validateContract} from '../../skills/color-sense/tools/interface-review.mjs';
+const root=new URL('../../skills/color-sense/',import.meta.url),read=p=>readFileSync(new URL(p,root),'utf8');
 const contract=JSON.parse(read('templates/interface-contract.json'));
 function fixture(fn){const t=mkdtempSync(join(tmpdir(),'color-review-test-'));try{const c=join(t,'contract.json'),h=join(t,'input.html'),out=join(t,'run');writeFileSync(c,JSON.stringify(contract));writeFileSync(h,'<html><body style="background:white;color:black">Example</body></html>');const {manifest}=prepare(h,c,out);const evidence={...manifest,selfContainedVerified:true,selfContainmentEvidence:'Synthetic fixture',cases:contract.cases.map(x=>({...x,binding:manifest.binding,session:'synthetic-test',inspectionMethod:'synthetic fixture, NOT real vision',visualInspected:true,stateEvidence:'Synthetic unit test',reflow:'pass',assertions:x.assertions.map(a=>({assertion:a,actual:a.expected,pass:true})),observations:x.observations.map(o=>({...o,visible:true,supported:true,foreground:'#000000',background:'#ffffff',fontSize:30,fontWeight:700})),review:{separateAgent:true,contextSeparated:true,agentId:'synthetic-reviewer',observedReading:'Synthetic test',observations:'Synthetic test',scores:{fit:3,harmony:3,hierarchy:3,function:3},reasons:{fit:'Synthetic',harmony:'Synthetic',hierarchy:'Synthetic',function:'Synthetic'}}}))};fn({out,evidence,h,c});}finally{rmSync(t,{recursive:true,force:true})}}
 test('complete synthetic contract passes scoped gate, not actual vision',()=>fixture(({out,evidence})=>assert.equal(assess(out,evidence).status,'pass')));

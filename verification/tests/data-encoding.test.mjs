@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {auditDataEncoding} from '../../skills/color-expert/tools/data-encoding.mjs';
+import {auditDataEncoding} from '../../skills/color-sense/tools/data-encoding.mjs';
 const fixture=()=>({unit:{symbol:'mm',name:'millimetres'},domain:{lower:0,upper:125},luminanceDirection:'decreasing',bins:['#eee','#bbb','#888','#555','#222'].map((color,i)=>({lower:i*25,upper:(i+1)*25,lowerInclusive:true,upperInclusive:i===4,label:`Rainfall class ${i+1}`,color})),missingData:{value:null,label:'No observations',symbol:'×',color:'#ff00ff'}});
 const types=r=>[...r.coverageFailures,...r.semanticFailures].map(f=>f.type);
 test('valid half-open bins with closed last endpoint provide numeric non-color labels',()=>{

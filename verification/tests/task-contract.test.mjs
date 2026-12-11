@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {buildTaskContract as build} from '../../skills/color-expert/tools/task-contract.mjs';
+import {buildTaskContract as build} from '../../skills/color-sense/tools/task-contract.mjs';
 test('explicit expressive contracts respect flat intent rather than penalize missing depth',()=>{
  const flat=build({domain:'expressive-art',spatialIntent:'flat'}),depth=build({domain:'expressive-art',spatialIntent:'depth'});
  assert.deepEqual(flat.sourceRoutes,['expressive-palette']);assert.deepEqual(depth.sourceRoutes,['illustration-depth']);

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync,existsSync} from 'node:fs';
 import {resolve} from 'node:path';
-import {ROOT,retrieve} from '../../skills/color-expert/tools/workflow.mjs';
+import {ROOT,retrieve} from '../../skills/color-sense/tools/workflow.mjs';
 const read=p=>readFileSync(resolve(ROOT,p),'utf8');
 const files=(dir)=>readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(resolve(dir,e.name)):[resolve(dir,e.name)]);
 test('every candidate retrieval route resolves within its bounded budget',()=>{

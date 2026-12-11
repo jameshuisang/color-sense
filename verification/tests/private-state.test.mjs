@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync,chmodSync,symlinkSync,existsSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {ROOT,start,status} from '../../skills/color-sense/tools/workflow.mjs';
+import {privateStateRoot} from '../../skills/color-sense/tools/private-state.mjs';
+const brief={medium:'ui',task:{domain:'ui',theme:'light',states:['default']},scope:'private-project',goal:'Synthetic test',maxRevisions:1};
+const temp=t=>{const p=mkdtempSync(join(tmpdir(),'color-private-test-'));t.after(()=>rmSync(p,{recursive:true,force:true}));return p};
+const cli=(...args)=>spawnSync(process.execPath,args,{encoding:'utf8'});
+test('CLI refuses to run without an explicit state directory and never stores runs in the installed skill',()=>{const r=cli(join(ROOT,'tools/workflow.mjs'),'status','x');assert.equal(r.status,2);assert.match(r.stderr,/--state-dir/);assert.throws(()=>privateStateRoot(ROOT),/outside/);assert.throws(()=>privateStateRoot(join(ROOT,'knowledge')),/outside/);assert.ok(!existsSync(join(ROOT,'runs')))});
+test('state directory must be absolute, real and owner-only',t=>{const p=temp(t);assert.equal(typeof privateStateRoot(p),'string');assert.throws(()=>privateStateRoot('relative/path'),/absolute/);symlinkSync(p,join(p,'link'));assert.throws(()=>privateStateRoot(join(p,'link')),/symlink/);if(process.platform!=='win32'){chmodSync(p,0o755);assert.throws(()=>privateStateRoot(p),/owner-only/)}});
+test('a run started in a private directory is readable there and carries no stored-feedback fields',t=>{const p=temp(t);const s=start(p,brief);const now=status(p,s.id);assert.equal(now.stage,'awaiting-draft');assert.equal(now.label,'private-project');assert.ok(!('memoryBindings' in now)&&!('feedbackScope' in now));assert.ok(!existsSync(join(p,'.color-learning')))});
+test('removed feedback commands are rejected, not silently accepted',t=>{const p=temp(t);for(const cmd of ['memories','feedback','revoke']){const r=cli(join(ROOT,'tools/workflow.mjs'),cmd,'x','--state-dir',p);assert.equal(r.status,2,cmd);assert.match(r.stderr,/Usage/)}});
+test('workflow CLI invoked through an aliased asset path executes rather than silently exiting',t=>{const p=temp(t);symlinkSync(ROOT,join(p,'skill-alias'));const s=start(p,brief);const r=cli(join(p,'skill-alias/tools/workflow.mjs'),'status',s.id,'--state-dir',p);assert.equal(r.status,0,r.stderr);assert.equal(JSON.parse(r.stdout).id,s.id)});

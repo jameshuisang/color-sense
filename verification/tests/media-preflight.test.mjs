@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {auditMediaBrief} from '../../skills/color-expert/tools/media-preflight.mjs';
+import {auditMediaBrief} from '../../skills/color-sense/tools/media-preflight.mjs';
 // Independently frozen scenario declarations, not generated from validator output.
 const photo=()=>({medium:'photo',intent:'Preserve warm evening light and readable subject separation',viewingConditions:'Managed SDR desktop, controlled surround',input:{kind:'rendered',encoding:'sRGB',primaries:'sRGB',whitePoint:'D65',range:'full',outputTransformBaked:true},output:{encoding:'sRGB',primaries:'sRGB',whitePoint:'D65',target:'SDR web still'},operations:{applySameOutputTransform:false,useLUT:false}});
 test('known rendered-photo plan is only ready for review, never a visual pass',()=>{const r=auditMediaBrief(photo());assert.equal(r.status,'ready-for-host-review');assert.match(r.scope,/No image/)});

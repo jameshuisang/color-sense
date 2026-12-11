@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {pointIrradiance,lambertianRGB,exposeLinear} from '../../skills/color-expert/tools/light-transport-diagnostics.mjs';
-import {encode} from '../../skills/color-expert/tools/spaces.mjs';
+import {pointIrradiance,lambertianRGB,exposeLinear} from '../../skills/color-sense/tools/light-transport-diagnostics.mjs';
+import {encode} from '../../skills/color-sense/tools/spaces.mjs';
 test('ideal point light obeys inverse-square and cosine, not arbitrary shadow color',()=>{
  const e=pointIrradiance({intensity:100,distance:2,cosine:1});
  assert.equal(e,25);

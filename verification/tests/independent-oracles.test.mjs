@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {luminance,contrast,audit,rgb} from '../../skills/color-expert/tools/contrast.mjs';
-import {inspectRamp} from '../../skills/color-expert/tools/ramp.mjs';
-import {lambertianRGB,pointIrradiance,exposeLinear} from '../../skills/color-expert/tools/light-transport-diagnostics.mjs';
+import {luminance,contrast,audit,rgb} from '../../skills/color-sense/tools/contrast.mjs';
+import {inspectRamp} from '../../skills/color-sense/tools/ramp.mjs';
+import {lambertianRGB,pointIrradiance,exposeLinear} from '../../skills/color-sense/tools/light-transport-diagnostics.mjs';
 const near=(actual,expected,tolerance=1e-12)=>assert.ok(Math.abs(actual-expected)<=tolerance,`${actual} != independent expected ${expected}`);
-// Expected constants below are NOT produced by imports above. See guides/test-oracles.md.
+// Expected constants below are NOT produced by imports above. See verification/test-oracles.md.
 // WCAG 2.2 normalized primary coefficients; black contrast = (Y+.05)/.05.
 test('independent WCAG chromatic primary anchors defeat grayscale-only oracles',()=>{
  for(const [hex,y,ratio] of [['#ff0000',.2126,5.252],['#00ff00',.7152,15.304],['#0000ff',.0722,2.444]]){near(luminance(hex),y);near(contrast(hex,'#000000'),ratio)}

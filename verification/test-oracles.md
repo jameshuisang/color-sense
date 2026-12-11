@@ -2,11 +2,9 @@
 
 A green suite is not evidence that every test is independent, complete or useful. Classify the claim before choosing its oracle. Never compute an expected value by calling the implementation under test or a helper sharing the same disputed logic.
 
-## Audit and new evidence
+## Seeded faults
 
-A read-only independent audit seeded faults into disposable copies of the previous 87-test candidate. Three faults survived the entire suite: swapping red/blue luminance weights, rejecting exact threshold equality, and making the browser collector echo expected state values as observed facts. These are demonstrated test sensitivity gaps, not discovered production bugs. The unmutated implementation did not contain those faults.
-
-Added fixed numerical anchors and deliberately mismatched DOM fixtures. The current core regression suite passes. `npm run test:mutations` verifies a twenty-seven-test unmodified numerical/collector/media/safety baseline and then detects eleven isolated seeded faults in temporary copies: the three above, omitted nonlinear decoding, reuse of the first irradiance channel, clipping HDR exposure, allowing double output transforms and allowing double print color management, ignoring the ledger checkpoint and ignoring changed consumed feedback, and treating SVG CSS color as paint. Syntax/import failure does not count as detection. The script requires an assertion failure and restores each copy before the next mutation. This is a targeted experiment, not a comprehensive mutation score.
+`npm run test:mutations` copies the skill to a temporary directory, confirms the oracle tests pass unmodified, then applies each seeded fault in `verification/tools/check-mutations.mjs` in turn and requires an assertion failure for it. A syntax or import failure does not count as detection. Each copy is restored before the next fault. This is a targeted sensitivity check, not a comprehensive mutation score.
 
 ## Independent anchor provenance
 
@@ -27,7 +25,6 @@ Added fixed numerical anchors and deliberately mismatched DOM fixtures. The curr
 | DOM collector mocks | Extraction and assertion logic on controlled structures | Real-browser paint/layout completeness |
 | Review state-machine/evidence fixtures | Missing/stale/contradictory attestations are rejected | Real pixels seen, authentic independent cognition |
 | Index, wording, schema and manifest checks | Packaging and contract integrity | Scientific truth or creative quality |
-| Historical two-case browser review | One model's observed findings on those frozen cases | Universal taste, human preference or unseen-task performance |
 
 Keep integrity checks, but label them honestly. A synthetic all-pass evidence object is acceptable for testing gate mechanics, never as efficacy evidence. Existing space round trips remain supplementary to known anchors, not the sole oracle. More independently sourced vectors and real-browser negative probes remain worthwhile.
 
@@ -40,8 +37,6 @@ Keep integrity checks, but label them honestly. A synthetic all-pass evidence ob
 5. Test a collector's observations independently from downstream consumers. Mocks do not replace actual rendered/browser integration tests.
 6. For creative efficacy, freeze briefs, criteria and resource budgets before generation; use unseen applied tasks, independent rationale-blind review and relevant human evidence where required. Never use the author model's own expected praise as ground truth.
 7. Have a separate reviewer challenge the oracle. Report integrity, numerical, integration and efficacy outcomes separately. Passing tests cannot guarantee absence of circularity or bugs.
-
-These are project engineering rules, not changes to the assistant's personal saved instructions.
 
 ## SVG paint regression
 

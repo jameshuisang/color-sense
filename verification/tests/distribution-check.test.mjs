@@ -4,7 +4,7 @@ import {mkdtempSync,writeFileSync,rmSync,symlinkSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {createHash} from 'node:crypto';
-import {verifyDistribution} from '../../skills/color-expert/tools/verify-distribution.mjs';
+import {verifyDistribution} from '../../skills/color-sense/tools/verify-distribution.mjs';
 function fixture(fn){const p=mkdtempSync(join(tmpdir(),'color-distribution-test-'));try{writeFileSync(join(p,'hello.txt'),'safe');writeFileSync(join(p,'distribution-manifest.json'),JSON.stringify({files:[{path:'hello.txt',sha256:createHash('sha256').update('safe').digest('hex')}]}));fn(p)}finally{rmSync(p,{recursive:true,force:true})}}
 test('distribution verifier accepts consistent exact inventory',()=>fixture(p=>assert.equal(verifyDistribution(p).status,'pass')));
 test('distribution verifier rejects changed or extra files',()=>fixture(p=>{writeFileSync(join(p,'hello.txt'),'changed');assert.throws(()=>verifyDistribution(p),/Changed/);writeFileSync(join(p,'extra.txt'),'extra');assert.throws(()=>verifyDistribution(p),/inventory/)}));

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {diagnoseRegions} from '../../skills/color-expert/tools/region-diagnostics.mjs';
+import {diagnoseRegions} from '../../skills/color-sense/tools/region-diagnostics.mjs';
 const pair=(a,b,name='Plane A to plane B')=>({name,a,b});
 const run=(a,b)=>diagnoseRegions({pairs:[pair(a,b)]}).results[0];
 test('region diagnostics equal colors have zero deltas and no verdict',()=>{

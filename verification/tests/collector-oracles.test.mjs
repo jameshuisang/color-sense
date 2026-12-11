@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
-const source=readFileSync(new URL('../../skills/color-expert/tools/interface-browser-collector.js',import.meta.url),'utf8');
+const source=readFileSync(new URL('../../skills/color-sense/tools/interface-browser-collector.js',import.meta.url),'utf8');
 function inspect(assertions,{missing=false,duplicate=false}={}){
  const el={textContent:'Actual error',hidden:false,getAttribute:name=>name==='aria-invalid'?'true':null};
  const document={querySelectorAll:()=>missing?[]:duplicate?[el,el]:[el],querySelector:()=>({content:'test-binding'}),activeElement:null,documentElement:{scrollWidth:375}};
