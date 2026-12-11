@@ -12,19 +12,19 @@
     },
     {
       "path": "LICENSE",
-      "sha256": "8f2cdf6c649fea7b1739ad011dfcc843d40ce7d065dbd1c4bdac8f86bae33dfc"
+      "sha256": "99b206b02d724067837e6b64445d17cd70704a2af939887cd893952170d89ea4"
     },
     {
       "path": "README.md",
-      "sha256": "0365390e2896b38689e8c48ed082eeba93ba4441909f8dd8e66db35fc4cea8d1"
+      "sha256": "4ed8487e70ba6a2c90c67d9a409da29b655c0f24068c48725bd8e19a666a9c2e"
     },
     {
       "path": "SKILL.md",
-      "sha256": "5bc3ede5e66c40f34374883b1043395a59c61fc47a2751e12f628b9ea28342c3"
+      "sha256": "dadf7c08b209c06d422c45ff31e5d2bcc3faf741e07a9072a6e8d83c77f4d951"
     },
     {
       "path": "THIRD-PARTY-NOTICES.md",
-      "sha256": "7f95f27299c7e64a9ee67922732908c6f1737bdb3b2eabd1f6f0a76258b1426b"
+      "sha256": "bc135c7f72a7dec121b6b996eaabe30557f5ea3fb3c5f4051510cf2e2c6644e7"
     },
     {
       "path": "guides/domain-contracts.md",
@@ -32,11 +32,11 @@
     },
     {
       "path": "guides/getting-started.md",
-      "sha256": "166f8d1622a9e21d682f8b182fb737fd3880355f039f208656ecb733e8b49243"
+      "sha256": "4191ac924fbf440f3c2a80fac57d50fe8a4e640d517f1dde97b2f0083dc7d76b"
     },
     {
       "path": "guides/interface-review.md",
-      "sha256": "e480a08a0ad7e0ea57bdd02270ceaef6b14fb101be976b4b554cfd5e51d16403"
+      "sha256": "1e6093d8f085726abac36e965d75b2333a0150e5cf96253d96d3b13bf21a108a"
     },
     {
       "path": "guides/locked-color-edits.md",
@@ -64,11 +64,11 @@
     },
     {
       "path": "knowledge/convictions.md",
-      "sha256": "708720fb9ff20ebe3b821984c137dbb3178fb5561fa7762b49c48ac6e9ec7dd1"
+      "sha256": "f8277738883a53be3f941c177e7ceaf0b20752a27ea0b52b8331932394f3c47a"
     },
     {
       "path": "knowledge/index.json",
-      "sha256": "11d39b26b1b08c83d8161ebe9db8826499f64831d07016e1a53e93380c43f486"
+      "sha256": "987040ab8a79da76f91a3a9718e89ba1552341aa7ed9b72d0fc7c441717adf59"
     },
     {
       "path": "knowledge/principles.json",
@@ -92,7 +92,7 @@
     },
     {
       "path": "knowledge/references/brand-identity.md",
-      "sha256": "f3b7aa760003066051a4b2075c2cec4cf4f5867d961f4c79231835f821f4f9a7"
+      "sha256": "4312586afaca6df0f92265f42f0f5da1ddee95fb7bc7d8987748d5d71b0afe93"
     },
     {
       "path": "knowledge/references/character-harmony.md",
@@ -117,6 +117,10 @@
     {
       "path": "knowledge/references/color-science-foundations.md",
       "sha256": "6ac5ad09500e0116370a9c3b3548b2a9f7a2c1cb597fdc8694d1d7664f2a82eb"
+    },
+    {
+      "path": "knowledge/references/composition.md",
+      "sha256": "74c115800c771ec3b417a8bc44de69ba0be0b79ea0c06d55d14895921499f20f"
     },
     {
       "path": "knowledge/references/confident-color.md",
@@ -148,7 +152,7 @@
     },
     {
       "path": "knowledge/references/derge-keying.md",
-      "sha256": "0a5987118ee194fce7934b130e1983e3a587cdd9b7050976a0a8cb176e7192e6"
+      "sha256": "9aa08943d9b5cf59838e5354f9bc799e4c7db1fa75497d2772dc760406113092"
     },
     {
       "path": "knowledge/references/dimensional-light-color.md",
@@ -204,7 +208,7 @@
     },
     {
       "path": "knowledge/references/palette-craft.md",
-      "sha256": "dcac9f6ca2d6e37513defa3bbd149b68762c0adf36324b68c039b5e9228a7a55"
+      "sha256": "b5e74659e854821d3624da374f5bd75cae75ecb8796e52e63532cf45d37896c8"
     },
     {
       "path": "knowledge/references/photo-video-grading.md",
@@ -224,7 +228,7 @@
     },
     {
       "path": "knowledge/source-coverage.json",
-      "sha256": "9158da254ec733057485cf34f4bcf5852a44ae9600b9a7b805a9fc35e9f5a7a4"
+      "sha256": "1bd22117137ffc693a0d86a06b8bad26209a18470af65f36edaab44ae51a3f2b"
     },
     {
       "path": "licenses/apca-w3-0.1.9.md",
@@ -244,11 +248,11 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "1f189e8048be2c328ef87a1cab51e89d096183fb640bf0dd7473c76df45481b5"
+      "sha256": "c828c4e82ce53554f04598015994afcf4384e1d04d797e5bccd8838ee99b432e"
     },
     {
       "path": "package.json",
-      "sha256": "9e8939b1cec8670da7531c72fe53a66f56ec4da659cb8958c54aec296345bb8e"
+      "sha256": "316fd3956503ceb154e8d3e80e219ffecffcf7860be36bab4596871aa3e4031b"
     },
     {
       "path": "templates/demo-candidate.json",
@@ -364,7 +368,7 @@
     },
     {
       "path": "tools/workflow.mjs",
-      "sha256": "3dd79ccbe8acd8341bfe8f33e367335d520564714ba525c09ce76cf0cf0383e8"
+      "sha256": "76e3e6303c2841c17f5dd7487787dfb95e37dc0c396cc69d332ecd831eb3d459"
     }
   ]
 }

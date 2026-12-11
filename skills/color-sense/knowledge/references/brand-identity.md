@@ -1,6 +1,6 @@
 # Brand color
 
-Project method, written 2026-12-09. Studio practice and project judgment, not research. Read `knowledge/references/palette-craft.md` first; this adds what is particular to an identity.
+Read `knowledge/references/palette-craft.md` first; this adds what is particular to an identity.
 
 ## What a brand palette is for
 

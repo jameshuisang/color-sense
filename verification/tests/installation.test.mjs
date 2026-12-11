@@ -5,7 +5,7 @@ import {tmpdir} from 'node:os';
 import {join,resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
-const source=fileURLToPath(new URL('../../skills/color-expert/',import.meta.url));
+const source=fileURLToPath(new URL('../../skills/color-sense/',import.meta.url));
 function isolated(t){const dir=mkdtempSync(join(tmpdir(),'color-install-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));const skill=join(dir,'installed');cpSync(source,skill,{recursive:true});mkdirSync(join(dir,'work'));return {dir,skill,cwd:join(dir,'work')}}
 test('installed skill alone resolves all routes and verifies its own manifest from another cwd',t=>{
  const {skill,cwd}=isolated(t);

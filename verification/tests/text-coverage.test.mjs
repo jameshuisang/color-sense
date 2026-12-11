@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {auditTextCoverage} from '../../skills/color-expert/tools/text-coverage.mjs';
+import {auditTextCoverage} from '../../skills/color-sense/tools/text-coverage.mjs';
 const entry=(id='title',foreground='#000',backgrounds=['#fff'])=>({id,foreground,backgrounds,minimum:4.5});
 const input=(inventory=[entry()],functionalTextIds=['title'])=>({functionalTextIds,inventory,noFunctionalText:false});
 test('text coverage passes complete observed inventory and reports every background',()=>{
@@ -43,7 +43,7 @@ test('text coverage CLI exit codes and bounded regular-file input',async()=>{
  const {fileURLToPath}=await import('node:url');
  const {spawnSync}=await import('node:child_process');
  const dir=mkdtempSync(join(tmpdir(),'text-coverage-'));
- const script=fileURLToPath(new URL('../../skills/color-expert/tools/text-coverage.mjs',import.meta.url));
+ const script=fileURLToPath(new URL('../../skills/color-sense/tools/text-coverage.mjs',import.meta.url));
  const cli=path=>{
   const result=spawnSync(process.execPath,[script,path],{encoding:'utf8',timeout:3000});
   assert.equal(result.error,undefined);return result;

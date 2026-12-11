@@ -10,7 +10,7 @@ const chrome=process.env.COLOR_EXPERT_CHROME??['/Applications/Google Chrome.app/
 test('real browser: CSS overrides SVG group fill; collector rejects SVG but accepts HTML',{skip:!chrome&&'Chrome/Chromium unavailable; real-browser paint not tested'},()=>{
  const dir=mkdtempSync(join(tmpdir(),'color-svg-browser-'));
  try{
-  const helper=readFileSync(new URL('../../skills/color-expert/tools/interface-browser-collector.js',import.meta.url),'utf8');
+  const helper=readFileSync(new URL('../../skills/color-sense/tools/interface-browser-collector.js',import.meta.url),'utf8');
   const html=`<!doctype html><style>body{background:#19232f;color:white}text{fill:#202832}.nav{fill:#abb5c2}</style>
 <svg width="300" height="100"><g class="nav"><text id="svg-label" x="10" y="30">Navigation</text></g></svg><p id="html-label">Navigation</p><pre id="result"></pre>
 <script>const inspect=(${helper});const observations=['svg-label','html-label'].map(id=>({id,selector:'#'+id,kind:'text'}));const data=inspect({id:'paint',state:'default',assertions:[],observations});data.svgFill=getComputedStyle(document.getElementById('svg-label')).fill;data.svgColor=getComputedStyle(document.getElementById('svg-label')).color;document.getElementById('result').textContent=JSON.stringify(data);</script>`;

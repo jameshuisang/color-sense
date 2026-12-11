@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {convert,decode,encode} from '../../skills/color-expert/tools/spaces.mjs';
+import {convert,decode,encode} from '../../skills/color-sense/tools/spaces.mjs';
 const cv=(from,to,coords)=>convert({from,to,coords});
 const near=(a,b,t=1e-6)=>a.forEach((v,i)=>assert.ok(Math.abs(v-b[i])<t,`${a} != ${b}`));
 test('space transfer functions preserve linear toe, negatives and known mid-gray',()=>{

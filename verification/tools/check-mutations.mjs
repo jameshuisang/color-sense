@@ -5,7 +5,7 @@ import {resolve,dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
 const repo=resolve(dirname(fileURLToPath(import.meta.url)),'../..');
-const root=join(repo,'skills/color-expert');
+const root=join(repo,'skills/color-sense');
 const mutations=[
  ['ignore-edit-locks','edit-constraints.mjs','if(locked.locked.includes(w.property)&&related(w.region,locked.id))','if(false)'],
  ['ignore-parent-locks','edit-constraints.mjs','const related=(a,b)=>inside(a,b)||inside(b,a);','const related=(a,b)=>a===b;'],
@@ -22,13 +22,13 @@ const mutations=[
 ];
 const dir=mkdtempSync(join(tmpdir(),'color-mutation-'));
 try{
- const copied=join(dir,'skills/color-expert');mkdirSync(join(dir,'skills'),{recursive:true});cpSync(root,copied,{recursive:true});mkdirSync(join(dir,'verification/tests'),{recursive:true});
+ const copied=join(dir,'skills/color-sense');mkdirSync(join(dir,'skills'),{recursive:true});cpSync(root,copied,{recursive:true});mkdirSync(join(dir,'verification/tests'),{recursive:true});
  const selected=['independent-oracles','collector-oracles','media-preflight','private-state','edit-constraints'];
  for(const name of selected)cpSync(join(repo,'verification/tests',name+'.test.mjs'),join(dir,'verification/tests',name+'.test.mjs'));
  const run=()=>spawnSync(process.execPath,['--test','--test-reporter=tap',...selected.map(n=>'verification/tests/'+n+'.test.mjs')],{cwd:dir,encoding:'utf8',timeout:30000});
  const baseline=run();if(baseline.status!==0)throw Error('Unmodified oracle suite failed: '+baseline.stdout+baseline.stderr);
  const results=[];
- for(const [name,file,from,to] of mutations){const path=join(dir,'skills/color-expert/tools',file),original=readFileSync(path,'utf8');if(original.split(from).length!==2)throw Error('Mutation target drift: '+name);writeFileSync(path,original.replace(from,to));
+ for(const [name,file,from,to] of mutations){const path=join(dir,'skills/color-sense/tools',file),original=readFileSync(path,'utf8');if(original.split(from).length!==2)throw Error('Mutation target drift: '+name);writeFileSync(path,original.replace(from,to));
   const syntax=spawnSync(process.execPath,['--check',path],{encoding:'utf8'});if(syntax.status!==0)throw Error('Invalid mutation syntax: '+name);
   const r=run();const detected=r.status===1&&r.stdout.includes('ERR_ASSERTION')&&!/ERR_MODULE_NOT_FOUND|SyntaxError/.test(r.stdout+r.stderr);results.push({name,detected});writeFileSync(path,original);if(!detected)throw Error('Mutant survived or failed for unrelated reason: '+name);
  }

@@ -1,6 +1,6 @@
-# Maintaining Color Expert
+# Maintaining Color Sense
 
-The installable skill is `skills/color-expert/`. All its runtime tools, guides, templates and required notices must work after that directory is copied alone. Private runs belong outside both repository and installation. The skill has no stored-preference feature; do not add user preferences to the knowledge notes as rules.
+The installable skill is `skills/color-sense/`. All its runtime tools, guides, templates and required notices must work after that directory is copied alone. Private runs belong outside both repository and installation. The skill has no stored-preference feature; do not add user preferences to the knowledge notes as rules.
 
 Run from the repository root:
 

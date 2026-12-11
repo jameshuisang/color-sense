@@ -1,4 +1,4 @@
-# Using Color Expert
+# Using Color Sense
 
 ## Requirements
 
@@ -9,7 +9,7 @@ npm ci --ignore-scripts --offline
 npm run check
 ```
 
-Run these commands from the installed `color-expert/` folder containing `package.json` and `SKILL.md`, not from `guides/`. Tell the agent to read `SKILL.md`, and provide audience, medium, intended impression, functional purpose and any existing constraints. Missing details should become stated assumptions, not a universal preset.
+Run these commands from the installed `color-sense/` folder containing `package.json` and `SKILL.md`, not from `guides/`. Tell the agent to read `SKILL.md`, and provide audience, medium, intended impression, functional purpose and any existing constraints. Missing details should become stated assumptions, not a universal preset.
 
 ## Choose the right path
 
@@ -21,11 +21,11 @@ Run these commands from the installed `color-expert/` folder containing `package
 
 ## Actual interface, complete sequence
 
-First create a new owner-only directory outside the installed skill and outside any shared project, for example `mkdir -m 700 "$HOME/color-expert-private-state"`. If it already exists, inspect it before reusing it. The tools require an absolute path with no group or other permissions; this is not encryption.
+First create a new owner-only directory outside the installed skill and outside any shared project, for example `mkdir -m 700 "$HOME/color-sense-private-state"`. If it already exists, inspect it before reusing it. The tools require an absolute path with no group or other permissions; this is not encryption.
 
 ```sh
-npm run interface -- prepare templates/interface-study.html templates/interface-contract.json "$HOME/color-expert-private-state/my-first-review"
-cp "$HOME/color-expert-private-state/my-first-review"/evidence.template.json "$HOME/color-expert-private-state/my-first-review"/evidence.json
+npm run interface -- prepare templates/interface-study.html templates/interface-contract.json "$HOME/color-sense-private-state/my-first-review"
+cp "$HOME/color-sense-private-state/my-first-review"/evidence.template.json "$HOME/color-sense-private-state/my-first-review"/evidence.json
 ```
 
 Prepare returns exit 3, meaning pending/unverified. The directory exists and is ready; do not chain the copy with `&&`. Reusing an existing run directory is rejected to protect prior evidence. Use a new name for every revision.
@@ -33,7 +33,7 @@ Prepare returns exit 3, meaning pending/unverified. The directory exists and is 
 Have the host read the generated review request and open the frozen page. Set each declared viewport and operate the stated controls. Collect measurements using the browser helper, record actual state assertions, and delegate fresh independent pixel review. The template includes all required fields but none of its observation or review defaults count as evidence. Follow `guides/interface-review.md`; browser-specific commands differ by host.
 
 ```sh
-npm run interface -- assess "$HOME/color-expert-private-state/my-first-review" "$HOME/color-expert-private-state/my-first-review"/evidence.json
+npm run interface -- assess "$HOME/color-sense-private-state/my-first-review" "$HOME/color-sense-private-state/my-first-review"/evidence.json
 ```
 
 - Exit 0: all declared checks passed within scope.
@@ -45,7 +45,7 @@ A pass is not full accessibility or superior taste. The supplied contract covers
 
 ## Troubleshooting
 
-- Missing file/source: retain the folder structure and run from the installed skill root (`color-expert/`).
+- Missing file/source: retain the folder structure and run from the installed skill root (`color-sense/`).
 - Manifest mismatch: the candidate has changed. Review the changed file; do not regenerate checksums blindly to conceal unknown additions.
 - No reviewer/vision: stop acceptance, preserve analysis and report the missing host capability.
 - Unsupported alpha/gradient/nontext: do not override supported flags; use qualified measurement or leave unverified.

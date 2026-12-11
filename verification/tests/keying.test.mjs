@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {auditKeying,keyedSet,yellowness,LIGHT_POLE} from '../../skills/color-expert/tools/keying.mjs';
-import {convert} from '../../skills/color-expert/tools/spaces.mjs';
+import {auditKeying,keyedSet,yellowness,LIGHT_POLE} from '../../skills/color-sense/tools/keying.mjs';
+import {convert} from '../../skills/color-sense/tools/spaces.mjs';
 
 // Independent expectations: hues are built here from OKLCH, never from the tool's own targets.
 const hex=(L,C,h)=>{const r=convert({from:'oklch',to:'srgb',coords:[L,C,h]});assert.ok(r.gamut.srgb,`fixture out of gamut ${L} ${C} ${h}`);return '#'+r.coords.map(v=>Math.round(Math.min(1,Math.max(0,v))*255).toString(16).padStart(2,'0')).join('');};

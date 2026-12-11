@@ -1,7 +1,7 @@
 // Expectations frozen from independent audit cases before checker implementation.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {auditEditConstraints} from '../../skills/color-expert/tools/edit-constraints.mjs';
+import {auditEditConstraints} from '../../skills/color-sense/tools/edit-constraints.mjs';
 const base=()=>({mappingComplete:true,regions:[{id:'scene',parent:null,locked:[]},{id:'ink',parent:'scene',locked:['stroke','fill','geometry']},{id:'frame',parent:'scene',locked:['geometry']}],overlaps:[],writes:[{region:'frame',property:'fill',value:'#17454b'}]});
 test('frozen control: geometry protection permits mapped interior fills, not fidelity certification',()=>{const r=auditEditConstraints(base());assert.equal(r.status,'consistent-declaration');assert.equal(r.preservesPixelsVerified,false)});
 test('frozen conflict: recoloring mortar on locked contour is forbidden',()=>{const p=base();p.writes=[{region:'ink',property:'stroke',value:'#eee8d9'}];assert.equal(auditEditConstraints(p).status,'contradiction')});
@@ -23,7 +23,7 @@ test('CLI through symlink executes validation and fails closed on invalid inputs
  const dir=mkdtempSync(join(tmpdir(),'color-edit-cli-'));
  try {
   const alias=join(dir,'check.mjs');
-  symlinkSync(fileURLToPath(new URL('../../skills/color-expert/tools/edit-constraints.mjs',import.meta.url)),alias);
+  symlinkSync(fileURLToPath(new URL('../../skills/color-sense/tools/edit-constraints.mjs',import.meta.url)),alias);
   for(const [name,contents] of [['missing.json',null],['malformed.json','{'],['invalid.json','{}']]){
    const input=join(dir,name);if(contents!==null)writeFileSync(input,contents);
    const r=spawnSync(process.execPath,[alias,input],{encoding:'utf8'});

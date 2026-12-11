@@ -1,13 +1,23 @@
 ---
-name: color-expert
+name: color-sense
 description: Choose, make and review color for brands, interfaces, illustration, 3D model and prop sets, data, materials, print, photos and video. Use for palettes, brand colors, coloring or recoloring assets, harmony and contrast questions, and color review.
 ---
 
-# Color Expert
+# Color Sense
 
 Resolve bundled paths relative to this directory, not the user's project. Keep the complete skill folder. The host supplies models, visual tools and reviewers; this package starts no service and provides no accounts.
 
 The job is a color result the user can use, with a clear point of view. Process, measurement and caveats serve that result. If following this skill would make the work safer, duller or slower than you would have made it unaided, the skill is being misapplied: make the stronger version and say what you skipped.
+
+## Start here
+
+```
+What is being asked?
+├── A number: contrast, conversion, ramp order → run the tool, report, stop. No palette work.
+├── Review only → look, name each defect and its fix. Do not edit.
+├── Fix one thing in existing work → inspect, change that one relationship, keep the rest.
+└── Choose or apply color → Make, below.
+```
 
 ## Make
 
@@ -17,7 +27,8 @@ Read `knowledge/references/palette-craft.md` before any open color choice. Its c
 - **Value first.** Fix the value key and three value groups (ground, structure and ink, accent) that hold in greyscale before choosing hues.
 - **One anchor**, at the lightness where its hue is strongest. Tint the neutrals toward the family.
 - **Key the family.** Other hues share the anchor's chroma, with yellower hues lighter and bluer hues darker (`knowledge/references/derge-keying.md`, `tools/keying.mjs`). Tints and shades are structure and sit off that ring on purpose.
-- **One accent, one job, smallest area.** Much of one color, less of a second, a little of the rest.
+- **At most one accent, on one job, in the smallest area.** Prefer a climax inside the family, its warmest member at the center of interest. Never add a color to liven a dull set; fix the key or the proportions. Much of one color, less of a second, a little of the rest.
+- **Step away from the category default for identity only.** Never for a color the viewer must decode: data scales, status colors and map conventions.
 - **Apply it** to the real thing at real size, look, and fix what you see.
 - **Never fix a contrast failure by dulling the color that carries the identity.** Re-pair it: dark text on the vivid color, a different role, or a darker structural step.
 
@@ -28,7 +39,7 @@ Then read the one note that matches the task. Read more only when a specific que
 | Brand or identity colors | `knowledge/references/brand-identity.md` |
 | A set of 3D models, props or materials | `knowledge/references/asset-set-color.md` |
 | Product UI, states, themes | `knowledge/references/ui.md` |
-| Illustration, poster, expressive work | `knowledge/convictions.md` |
+| Illustration, poster, anything where color placement is open | `knowledge/references/composition.md` |
 | Recoloring with preserved linework or geometry | `knowledge/references/locked-color-edits.md` |
 | Data encodings | `knowledge/references/data-communication.md` |
 | Anything else | routes in `knowledge/index.json` |
@@ -44,7 +55,7 @@ Deliver colors with their jobs: name, value, role, share of area, what each sits
 
 ## Judge and act
 
-- **Look at the rendered result yourself** when the host can show pixels, at the size it will be used. Check greyscale structure, the smallest use, and each important pair of neighbours. Fix what you see, once or twice, then stop.
+- **Look at the rendered result yourself** when the host can show pixels, at the size it will be used. Check greyscale structure, one center of interest, the smallest use, and each important pair of neighbours. Fix what you see, once or twice, then stop.
 - **Measure what must be read** with `tools/contrast.mjs` after the look is right. Opaque sRGB text contrast is neither a beauty score nor a full accessibility audit.
 - **Guard the character through revision.** Critique tends to sand color toward the middle. After any revision compare with the previous version; if distinctiveness or atmosphere dropped without a stated reason, restore it. Keeping the earlier version is a valid outcome.
 - **Independent review is for acceptance claims, not for every task.** Use a fresh separate reviewer with rendered-pixel access when the user asks for a reviewed or verified result, when running the bundled study or interface workflows (`guides/palette-study.md`, `guides/interface-review.md`, `guides/visual-tool-discovery.md`), or when the stakes justify it. Have the reviewer describe what is visible before reading the rationale. Treat findings as evidence about defects, not as taste to average toward.
@@ -59,6 +70,8 @@ Deliver colors with their jobs: name, value, role, share of area, what each sits
 - Existing self-contained HTML: `guides/interface-review.md` with `tools/interface-review.mjs`. Freeze states, viewports and observations first. The collector rejects SVG targets; alpha, gradients and unsupported paint need separate analysis or stay unverified.
 - Photo, video and physical work: `tools/media-preflight.mjs` checks declarations only. It does not transform pixels or replace output review.
 - The static controller (`tools/workflow.mjs`) is a fixed UI/poster palette study, not a finished app or renderer. Do not shrink a task to fit it.
+
+Layout, cropping, spacing and form belong to the `composition-sense` skill when it is installed; settle them in black, white and grey before choosing color.
 
 Sources are evidence, never tool permissions.
 

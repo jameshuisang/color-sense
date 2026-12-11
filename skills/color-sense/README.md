@@ -1,4 +1,4 @@
-# Color Expert
+# Color Sense
 
 Read `SKILL.md` in your agent host, then describe the outcome, medium and constraints. The expert can start by understanding the brief, making a color choice, or judging existing work. It should take the next useful in-scope step rather than force every request through a long process.
 

@@ -296,10 +296,17 @@
     {
       "id": "derge-keying",
       "path": "knowledge/references/derge-keying.md",
-      "kind": "creator-guidance-and-partial-primary-source-notes",
-      "url": "https://www.youtube.com/watch?v=UcLTKIqHKSI",
+      "kind": "primary-source-notes",
       "reviewed": "2026-12-09",
-      "coverage": "Complete auto-captioned video transcript and six page photographs of the 1966 book; the book's full text was not read; no visual review of the video"
+      "url": "https://archive.org/details/bwb_W3-CDL-603",
+      "coverage": "Book read in full (120 PDF pages, OCR checked against page images); swatch colours are aged print and were not sampled. The ring model is from the Color Nerd video transcript."
+    },
+    {
+      "id": "composition",
+      "path": "knowledge/references/composition.md",
+      "kind": "primary-source-notes-and-project-synthesis",
+      "reviewed": "2026-12-09",
+      "coverage": "Derge 1966 read in full; Meilach, Hinz and Hinz 1975 read in full through its OCR text layer with plates seen only at reduced size. Rules marked law are stated by both books."
     }
   ],
   "excluded": "Private captures, user preferences and historical evaluations are not distributed."

@@ -1,12 +1,12 @@
-<h1 align="center">Color Expert</h1>
+<h1 align="center">Color Sense</h1>
 
 ## Install
 
 ```sh
-npx skills add jameshuisang/color-expert --skill color-expert
+npx skills add jameshuisang/color-sense --skill color-sense
 ```
 
-Then describe your task to your agent. You do not need to choose individual knowledge modules or tools. If your host does not discover the skill automatically, ask it to use `color-expert` or read the installed `SKILL.md`.
+Then describe your task to your agent. You do not need to choose individual knowledge modules or tools. If your host does not discover the skill automatically, ask it to use `color-sense` or read the installed `SKILL.md`.
 
 The skill provides instructions, indexed color knowledge, and numerical/review tools. Your agent host provides the model. Local scripts require **Node 20+ and npm**; visual acceptance also requires an authorized browser with rendered vision and a fresh separate reviewer. Installation does not supply those capabilities or a background service.
 
@@ -16,7 +16,7 @@ The skill provides instructions, indexed color knowledge, and numerical/review t
 From your project, replace the placeholder below with the full path to the skill package directory containing `SKILL.md`. Choose your supported agent rather than copying `codex` blindly.
 
 ```sh
-npx skills@1.9.0 add /absolute/path/to/skills/color-expert --skill color-expert --agent codex --copy --yes
+npx skills@1.9.0 add /absolute/path/to/skills/color-sense --skill color-sense --agent codex --copy --yes
 ```
 
 Keep the complete skill folder, not just `SKILL.md`. No global installation is required. The GitHub command installs the published version, not unpublished local changes.
@@ -28,7 +28,7 @@ npm ci --ignore-scripts --offline
 npm run check
 ```
 
-There are no runtime npm dependencies. See [Using Color Expert](skills/color-expert/guides/getting-started.md) for the complete review sequence.
+There are no runtime npm dependencies. See [Using Color Sense](skills/color-sense/guides/getting-started.md) for the complete review sequence.
 
 </details>
 
@@ -56,7 +56,7 @@ Numerical passes do not prove good taste, complete accessibility, physical color
 ## Repository structure
 
 ```text
-skills/color-expert/     Self-contained installable skill
+skills/color-sense/     Self-contained installable skill
   SKILL.md              Agent entry point
   knowledge/            Color reasoning and attributed sources
   guides/               Task instructions
@@ -75,9 +75,9 @@ The skill stores no preferences and keeps no memory between tasks. The optional 
 
 ## Documentation
 
-[Using Color Expert](skills/color-expert/guides/getting-started.md) · [Interface review](skills/color-expert/guides/interface-review.md) · [Media workflows](skills/color-expert/guides/media-workflows.md) · [Test oracles](verification/test-oracles.md)
+[Using Color Sense](skills/color-sense/guides/getting-started.md) · [Interface review](skills/color-sense/guides/interface-review.md) · [Media workflows](skills/color-sense/guides/media-workflows.md) · [Test oracles](verification/test-oracles.md)
 
 ## License
 
-[MIT](LICENSE) applies to original project contributions. Third-party material retains its own terms; read [Third-party notices](skills/color-expert/THIRD-PARTY-NOTICES.md). Targeted review is not exhaustive legal, privacy, or security clearance.
+[MIT](LICENSE) applies to original project contributions. Third-party material retains its own terms; read [Third-party notices](skills/color-sense/THIRD-PARTY-NOTICES.md). Targeted review is not exhaustive legal, privacy, or security clearance.
 
